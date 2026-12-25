@@ -5,4 +5,5 @@ draft = "false"
 episode = "26"
 episode_type = "full"
 title = "Die Geschichte hinter sich lassen: Vom Mut, nach Abtreibungen inneren Frieden zu finden"
+spotify = "https://open.spotify.com/embed/episode/0aSN04VJaPFTANXsIdyqWZ"
 +++

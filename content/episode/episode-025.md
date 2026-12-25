@@ -5,4 +5,5 @@ draft = "false"
 episode = "25"
 episode_type = "full"
 title = "Trauer nach Abtreibung: Hilfe finden und Abschied nehmen | Schattenkind"
+spotify = "https://open.spotify.com/embed/episode/7rdliMzBHklOICU4IvmiaK"
 +++
